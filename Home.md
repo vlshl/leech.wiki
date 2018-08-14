@@ -1,1 +1,1 @@
-Welcome to the [Leech] wiki!
+Welcome to the [[Leech]] wiki!
